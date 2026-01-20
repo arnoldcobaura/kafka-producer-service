@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: producer-service
+
+  kafka:
+    bootstrap-servers: localhost:9092 #Donde esta corriendo el broker Kafka
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer #Clase que se encarga de serializar la llave
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer #Clase que se encarga de serializar el valor
+
+server:
+  port: 8080 #Puerto en el que se ejecuta el servicio
